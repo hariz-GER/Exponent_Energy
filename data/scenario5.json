@@ -1,0 +1,12 @@
+{
+  "scenario_name": "Scenario 5 - Network efficiency priority",
+  "weights": {"individual": 0.5, "operator": 0.5, "overall": 4.0},
+  "buses": [
+    {"id": "bus-BK-01", "operator": "kpn", "direction": "forward", "departure_time": "18:45"},
+    {"id": "bus-BK-02", "operator": "srs", "direction": "forward", "departure_time": "18:50"},
+    {"id": "bus-BK-03", "operator": "ksrtc", "direction": "forward", "departure_time": "18:55"},
+    {"id": "bus-KB-01", "operator": "kpn", "direction": "reverse", "departure_time": "18:45"},
+    {"id": "bus-KB-02", "operator": "srs", "direction": "reverse", "departure_time": "18:50"},
+    {"id": "bus-KB-03", "operator": "ksrtc", "direction": "reverse", "departure_time": "18:55"}
+  ]
+}

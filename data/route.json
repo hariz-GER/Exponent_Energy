@@ -1,0 +1,17 @@
+{
+  "route_id": "blr_kochi",
+  "endpoints": ["Bengaluru", "Kochi"],
+  "stations": [
+    {"id": "A", "chargers": 1},
+    {"id": "B", "chargers": 1},
+    {"id": "C", "chargers": 1},
+    {"id": "D", "chargers": 1}
+  ],
+  "segments": [
+    {"start": "Bengaluru", "end": "A", "distance_km": 100, "duration_min": 90},
+    {"start": "A", "end": "B", "distance_km": 120, "duration_min": 105},
+    {"start": "B", "end": "C", "distance_km": 100, "duration_min": 90},
+    {"start": "C", "end": "D", "distance_km": 120, "duration_min": 105},
+    {"start": "D", "end": "Kochi", "distance_km": 100, "duration_min": 90}
+  ]
+}

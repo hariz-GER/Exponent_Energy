@@ -1,0 +1,10 @@
+{
+  "scenario_name": "Scenario 3 - Evening wave",
+  "weights": {"individual": 1.0, "operator": 1.0, "overall": 1.0},
+  "buses": [
+    {"id": "bus-BK-01", "operator": "kpn", "direction": "forward", "departure_time": "19:00"},
+    {"id": "bus-BK-02", "operator": "ksrtc", "direction": "forward", "departure_time": "19:05"},
+    {"id": "bus-KB-01", "operator": "srs", "direction": "reverse", "departure_time": "19:10"},
+    {"id": "bus-KB-02", "operator": "kpn", "direction": "reverse", "departure_time": "19:15"}
+  ]
+}
